@@ -1,0 +1,76 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    color: black;
+}
+.make-note{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    input{
+        font-family: 'Segoe UI';
+        font-weight: 500;
+        width: 17rem;
+        height: 1.5rem;
+        border: none;
+        border-radius: 10px;
+    }
+    .note:focus-within{
+        outline: none;
+        border:none;
+    }
+    button{
+        margin-top: 1rem;
+        width: 4rem;
+        height: 1.5rem;
+        font-style: italic;
+        font-weight: 800;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    button:hover
+    {
+        border: 3px solid chocolate;
+    }
+
+}
+
+@font-face {
+    font-family: "yuse";
+    src:url(YuseiMagic-Regular.ttf);
+}
+.notes{
+    margin: 1rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-left: 0rem;   
+    p{
+        width: 19rem;
+        overflow-x: auto;
+        white-space: nowrap;
+        word-spacing: -2px;
+        font-weight: 800;
+        font-family: "yuse";
+    }
+    
+p::-webkit-scrollbar {
+  width: 2px;
+}
+
+p::-webkit-scrollbar-track {
+    background:white; /* color of the track */
+    border-radius: 10px;
+}
+
+p::-webkit-scrollbar-thumb {
+    background-color:white; /* color of the thumb */
+    border-radius: 10px; /* roundness of the scroll thumb */
+    cursor: pointer;
+}
+
+}
